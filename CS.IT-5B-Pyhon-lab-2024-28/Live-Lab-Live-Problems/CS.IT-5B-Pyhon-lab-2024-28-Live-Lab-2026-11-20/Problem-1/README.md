@@ -1,4 +1,4 @@
-# Problem 1: Create a LIst , tuple , dict & set
+# Problem 1: Operators in Python
 
 > **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **Submitted** (Evaluation Completed)
 
@@ -10,12 +10,12 @@
 | **Problem Type** | complete program |
 | **Score Achieved** | **Submitted** |
 | **Test Evaluation** | Evaluation Completed |
-| **Sync Timestamp** | Thursday, November 26, 2026 at 10:11 PM |
+| **Sync Timestamp** | Sunday, November 29, 2026 at 11:28 PM |
 | **Verified Evaluation** | 🛡️ LiveCode Classroom Telemetry |
 
 ## 📋 Problem Statement
 
-Without using inbuilt keywords and also verify them with the help of type() function
+use 4 main operators and perform calculations by using variables
 
 ## 💡 Solution Implementation
 
