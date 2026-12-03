@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 4 (Find data type of all the variables given below)
 # Score: Submitted (Evaluation Completed)
-# Synced: Wednesday, December 2, 2026 at 7:06 PM
+# Synced: Thursday, December 3, 2026 at 10:31 PM
 
 num1 = 90
 name = "vikram"
