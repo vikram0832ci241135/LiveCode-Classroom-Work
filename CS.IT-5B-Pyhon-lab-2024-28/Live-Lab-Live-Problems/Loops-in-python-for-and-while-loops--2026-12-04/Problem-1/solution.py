@@ -2,7 +2,7 @@
 # Batch: CS.IT 5B Pyhon lab 2024-28
 # Category: Live Lab Problems
 # Question: Problem 1 (Print the table)
-# Score: Submitted (Evaluation Completed)
+# Score: 1/1 (3/3 Test Cases Passed)
 # Synced: Friday, December 4, 2026 at 11:33 AM
 
 # Write your Python solution below
