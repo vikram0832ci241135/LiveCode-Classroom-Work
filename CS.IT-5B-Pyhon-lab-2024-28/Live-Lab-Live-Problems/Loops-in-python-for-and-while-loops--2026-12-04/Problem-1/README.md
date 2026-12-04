@@ -1,6 +1,6 @@
 # Problem 1: Print the table
 
-> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **Submitted** (Evaluation Completed)
+> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **1/1** (3/3 Test Cases Passed)
 
 | Attribute | Details |
 | :--- | :--- |
@@ -8,8 +8,8 @@
 | **Category** | 🔴 Live Lab Problem |
 | **Session Date** | 2026-12-04 |
 | **Problem Type** | complete program |
-| **Score Achieved** | **Submitted** |
-| **Test Evaluation** | Evaluation Completed |
+| **Score Achieved** | **1/1** |
+| **Test Evaluation** | 3/3 Test Cases Passed |
 | **Sync Timestamp** | Friday, December 4, 2026 at 11:33 AM |
 | **Verified Evaluation** | 🛡️ LiveCode Classroom Telemetry |
 
