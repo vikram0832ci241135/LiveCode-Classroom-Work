@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (Print the table)
 # Score: 1/1 (3/3 Test Cases Passed)
-# Synced: Sunday, December 6, 2026 at 3:58 PM
+# Synced: Sunday, December 6, 2026 at 3:59 PM
 
 # Write your Python solution below
 n = int(input("Enter anumber: "))
