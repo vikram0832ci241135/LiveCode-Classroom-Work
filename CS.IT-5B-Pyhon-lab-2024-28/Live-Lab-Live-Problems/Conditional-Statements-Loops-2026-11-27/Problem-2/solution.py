@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 2 (For loop with user input)
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, November 27, 2026 at 11:42 AM
+# Synced: Sunday, December 6, 2026 at 3:59 PM
 
 n = int(input())
 for i in range(1,n+1):
