@@ -10,7 +10,7 @@
 | **Problem Type** | complete program |
 | **Score Achieved** | **1/1** |
 | **Test Evaluation** | 4/4 Test Cases Passed |
-| **Sync Timestamp** | Wednesday, December 2, 2026 at 7:05 PM |
+| **Sync Timestamp** | Sunday, December 6, 2026 at 3:59 PM |
 | **Verified Evaluation** | 🛡️ LiveCode Classroom Telemetry |
 
 ## 📋 Problem Statement
