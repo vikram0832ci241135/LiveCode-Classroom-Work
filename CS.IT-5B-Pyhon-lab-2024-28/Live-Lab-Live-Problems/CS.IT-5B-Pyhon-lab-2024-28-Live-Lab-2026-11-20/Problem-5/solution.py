@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 5 (Create a LIst , tuple , dict & set)
 # Score: Submitted (Evaluation Completed)
-# Synced: Thursday, December 10, 2026 at 11:08 PM
+# Synced: Monday, December 14, 2026 at 11:21 PM
 
 my_list = [10, 20, 30, 40]
 my_tuple = (10, 20, 30, 40)
